@@ -1,0 +1,38 @@
+[
+    {
+        "name": "s",
+        "age": 21,
+        "Phone": 3214,
+        "Email": "234@123",
+        "pin": 1234,
+        "accountNo": "EM620^",
+        "Balance": 0
+    },
+    {
+        "name": "Saurabh ",
+        "age": 23,
+        "Phone": 9162049457,
+        "Email": "Saurabh@1234",
+        "pin": 1234,
+        "accountNo": "dj920#",
+        "Balance": 0
+    },
+    {
+        "name": "Saurabh Kumar Singh",
+        "age": 20,
+        "phone": "07739884352",
+        "email": "saurabh7070006797@gmail.com",
+        "pin": 1234,
+        "accountNo": "1U@2u4",
+        "balance": 0
+    },
+    {
+        "name": "Raushan Kumar",
+        "age": 19,
+        "phone": "9122459087",
+        "email": "saur@134",
+        "pin": 2345,
+        "accountNo": "6pf%26",
+        "balance": 0
+    }
+]
